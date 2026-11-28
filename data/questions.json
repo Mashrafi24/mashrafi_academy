@@ -1,0 +1,4 @@
+[
+ {"id":1,"subject":"Software Design","question":"Which UML diagram represents interactions between objects in chronological order?","options":["Class diagram","Sequence diagram","Use Case diagram","Deployment diagram"],"answerIndex":1,"bloom":"Understand","domain":"Cognitive","co":"CO4 (provisional)"},
+ {"id":2,"subject":"Software Design","question":"Which relationship represents a strong whole-part relationship in UML?","options":["Dependency","Association","Composition","Realization"],"answerIndex":2,"bloom":"Remember","domain":"Cognitive","co":"CO4 (provisional)"}
+]
